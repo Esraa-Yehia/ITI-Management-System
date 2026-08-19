@@ -52,7 +52,7 @@ This project manages ITI's academic activities including:
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - **SQL Server (SSMS)** — Database implementation
 - **Excalidraw** — ERD & Mapping diagrams
@@ -60,7 +60,7 @@ This project manages ITI's academic activities including:
 
 ---
 
-## 📌 Key Concepts Applied
+##  Key Concepts Applied
 
 - ER Modeling (Entities, Relationships, Attributes)
 - Weak Entity (Dependent)
